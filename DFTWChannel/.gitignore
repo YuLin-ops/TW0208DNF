@@ -1,0 +1,21 @@
+# IDFTWChannel 建置输出
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.vs/
+
+# NuGet
+packages/
+*.nupkg
+
+# 数据文件
+data/Script.pvf
+data/*.sqlite
+logs/
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

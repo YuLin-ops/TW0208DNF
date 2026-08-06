@@ -1,0 +1,2 @@
+请将台服客户端的 Script.pvf 放在此目录下。
+模拟端将从这里读取频道脚本 (etc/channel_info.etc)。
